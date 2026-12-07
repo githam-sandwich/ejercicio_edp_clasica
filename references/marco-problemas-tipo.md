@@ -1,3 +1,140 @@
+## 1 Mapa teórico mínimo {#mapa-teuxf3rico-muxednimo}
+
+### 1.1 Clasificación de las EDPs de segundo orden {#clasificaciuxf3n-de-las-edps-de-segundo-orden}
+
+Para
+
+$$A u_{xx}+B u_{xy}+C u_{yy}+D u_x+E u_y+F u=f,$$
+
+se define
+
+$$\Delta_c=B^2-4AC.$$
+
+Donde:
+
+  Condición      Tipo          Ejemplo
+  -------------- ------------- ------------------------
+  $\Delta_c<0$   elíptica      $\Delta u=0$
+  $\Delta_c=0$   parabólica    $u_t-\alpha^2u_{xx}=f$
+  $\Delta_c>0$   hiperbólica   $u_{tt}-c^2u_{xx}=f$
+
+**Uso en exámen.** Elíptica: campo estacionario, datos en todo el
+contorno. Parabólica: difusión, una condición inicial. Hiperbólica:
+ondas, dos condiciones iniciales.
+
+*Notas: Cap. 1.2--1.6.*
+
+### 1.2 Condiciones de contorno
+
+     Tipo                Condición              Significado
+  ----------- -------------------------------- -------------
+   Dirichlet               $u=g$                   valor
+    Neumann           $\partial_n u=g$             flujo
+     Robin     $\alpha\partial_n u+\beta u=g$      mixto
+
+Convención de flujo de calor:
+
+$$q=-k u_x.$$
+
+En una dimensión:
+
+$$\partial_n u=-u_x \quad (x=0), \qquad
+\partial_n u=u_x \quad (x=L).$$
+
+Enfriamiento Newton:
+
+$$-k\partial_n u=h(u-u_\infty), \qquad
+Bi=\frac{hL}{k}.$$
+
+*Notas: Cap. 1.4--1.6, cap. 3.2, cap. 4.4.*
+
+### 1.3 Terminología básica {#terminologuxeda-buxe1sica}
+
+  ------------------------------------
+        separación de variables
+      valor propio/función propia
+          estado estacionario
+    condición de frontera homogénea
+   condición de frontera no homogénea
+            Serie de Fourier
+            características
+  ------------------------------------
+
+## 2 Estrategia global del examen
+
+La mayoría de los problemas de los exámenes siguen el patrón:
+
+$$\begin{gathered}
+\text{modelo físico}
+\rightarrow \text{escalado}
+\rightarrow \text{límites}\\
+\rightarrow \text{estado estacionario}\\
+\rightarrow \text{levantamiento}
+\rightarrow \text{separación}
+\rightarrow \text{modos}.
+\end{gathered}$$
+
+### 2.1 Orden de respuesta estándar {#orden-de-respuesta-estuxe1ndar}
+
+1.  Identificar el tipo de ecuación: elíptica, parabólica, hiperbólica.
+
+2.  Identificar variables físicas y condiciones de contorno.
+
+3.  Elige escalas:
+
+    $$x=L\hat{x}, \qquad t=t_c\hat{t}, \qquad
+      u=u_{\mathrm{ref}}+U_c\hat{u}.$$
+
+4.  Transformar las derivadas explícitamente.
+
+5.  Sustituir en EDP y dividir por un coeficiente dominante.
+
+6.  Nombra grupos adimensionales: $Pe$, $Bi$, $Nu$, $\delta$, etc.
+
+7.  Interpretar regímenes límite.
+
+8.  Si las condiciones de contorno no son homogéneas, establezcer
+
+    $$u=v+w \qquad \text{o} \qquad u=u_s+w.$$
+
+9.  Aplicar la separación solo al problema con condiciones de contorno
+    homogéneas.
+
+10. Resolver el problema de valores propios espaciales.
+
+11. Ampliar los datos iniciales/fuente en funciones propias.
+
+12. Utilice el primer modo para un comportamiento prolongado.
+
+### 2.2 Frases genéricas útiles {#frases-genuxe9ricas-uxfatiles}
+
+Para difusión:
+
+$$u-u_s\sim C_1 e^{-\lambda_1 t}X_1(x)
+\qquad (t\to\infty).$$
+
+"El valor propio positivo más pequeño controla el comportamiento a largo
+plazo".
+
+Para números de Péclet grandes:
+
+$$Pe\gg 1 \quad \Rightarrow \quad
+\text{la advección domina en el interior del dominio.}$$
+
+"La difusión puede seguir siendo importante cerca del contorno o en
+capas delgadas".
+
+Para la penetración del calor:
+
+$$t_p\ll t_c
+\quad \Rightarrow \quad
+\text{el calor permanece cerca de la frontera},$$
+
+$$\begin{gather*}
+t_p \gg t_c \quad \Rightarrow \\
+\text{la temperatura tiende a equilibrarse en todo el cuerpo}.
+\end{gather*}$$
+
 ## 15 Plantillas de ejecicios de examen frecuentes
 
 ### 15.1 Ejercicio: "derivar la EDP adimensional"

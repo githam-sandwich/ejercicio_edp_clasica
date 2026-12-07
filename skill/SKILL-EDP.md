@@ -32,7 +32,7 @@ La columna "Secciones del marco original" indica de dónde procede cada contenid
 
 | Archivo | Contenido | Secciones del marco original |
 |---|---|---|
-| `marco-problemas-tipo.md` | Mapa teórico mínimo (clasificación de segundo orden, condiciones de contorno, terminología), **estrategia global y orden de respuesta estándar**, plantillas de ejercicios frecuentes, respuestas cualitativas y frases de examen | 1, 2, 15, 16 |
+| `marco-problemas-tipo.md` | Mapa teórico mínimo (clasificación de segundo orden, condiciones de contorno, terminología), **estrategia global y orden de respuesta estándar**, plantillas de ejercicios frecuentes, respuestas cualitativas y frases de examen | 1, 2, 15 |
 | `marco-primer-orden.md` | Clasificación por linealidad, método de características (lineal, semilineal, cuasilineal), Burgers y rotura, Charpit, sistemas de primer orden, transporte con reacción | 0, 14 |
 | `marco-adimensionalizacion.md` | Escalas lineales, regla de la cadena, tiempos y números característicos ($Pe$, $Bi$, $Nu$), balances integrales y conservación | 3, 4 |
 | `marco-separacion.md` | Homogeneización de condiciones de contorno (levantamientos), separación de variables, funciones propias estándar, proyección y series de Fourier, plantillas de calor, aproximación modal | 5, 6, 7, 8, 9, 10 |
